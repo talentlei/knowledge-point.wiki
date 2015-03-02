@@ -37,3 +37,12 @@ int val(10); int val=10;
 const int &ri = 0;  指向const的引用
 
 通过指定 const 变更为 extern,就可以在整个程序中访问 const 对象
+
+### 枚举是常量
+enum Points { point2d = 2, point2w,point3d = 3, point3w };默认地 后面的每个枚举成员赋的值比前面的大1。等价于
+enum Points { point2d = 2, point2w=3,point3d = 3, point3w=4 };
+
+### 类类型
+默认访问级别是private
+
+
