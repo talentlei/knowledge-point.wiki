@@ -20,6 +20,9 @@ inline 和宏的区别？
 extern的作用？
 extern 声明不是定义,也不分配存储空间。事实上,它只是说明变量定义在程序的其他地方。程序中变量可以声明多次,但只能定义一次。
 
+区分const指针和指向const对象的指针
+const double *ptr =&a;  //指向const对象的指针
+int *const ptr =&a;   //const指针  
 
 ## Java
 
