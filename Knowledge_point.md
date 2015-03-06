@@ -7,6 +7,12 @@ Welcome to the knowledge-point wiki!
 
 map的实现方法有哪些?
 
+map 和hash map的区别？
+
+map 和 multimap的区别？
+
+虚函数和继承的关系？
+
 static的作用？
 
 const的作用？
