@@ -30,6 +30,8 @@ extern 声明不是定义,也不分配存储空间。事实上,它只是说明�
 const double *ptr =&a;  //指向const对象的指针
 int *const ptr =&a;   //const指针  
 
+什么时候应使用指针形参?什么时候就使用引用形参
+
 ## Java
 
 
