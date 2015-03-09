@@ -1,3 +1,10 @@
+# 公司信息
+## freewheel
+在freewheel的师兄：
+
+
+
+
 ### pinterest   图片社交
 坐落**旧金山城**里，公司布置很有创意。
 
