@@ -99,3 +99,10 @@ dd
 iconv
 umask
 trap
+
+##变量 判断 重复动作
+export用于修饰或打印环境变量， readonly则使变量不得修改
+export命令仅将变量加到环境中，如果你要从程序的环境中删除变量，则要用env命令。env也可以临时的改变环境变量
+
+unset删除变量
+unset -f 删除函数
