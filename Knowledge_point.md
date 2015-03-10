@@ -60,7 +60,7 @@ http://www.zhihu.com/question/21883548
 
 LDA 和pLSA不同的是LDA中假设了很多先验分布，且一般参数的先验分布都假设为Dirichlet分布，其原因是**共轭分布时先验概率和后验概率的形式相同**。
 
-海量数据处理问题
+## 海量数据处理问题
 
 http://blog.csdn.net/v_july_v/article/details/7382693
 
