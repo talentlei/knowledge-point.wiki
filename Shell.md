@@ -78,3 +78,24 @@ awk的printf可以格式化输出内容。
 
 ##文本处理工具
 sort命令
+sort是不稳定排序
+
+删除重复
+sort -u 根据键值删除重复
+也可以用 sort 。。。| uniq 来删除重复
+
+uniq有3个好用的选项 -c统计次数  -u仅显示不重复条目， -d仅显示重复条目
+
+fmt重新格式化段落命令
+-s 仅切割较长行
+-w n 设置输出行宽度 
+
+wc 可以同时统计多个文件
+wc b.txt  bt.txt
+
+tail  -f选项可以循环查看该命令  可以持续观察末尾的行
+
+dd
+iconv
+umask
+trap
