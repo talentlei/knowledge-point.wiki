@@ -305,3 +305,99 @@ vector和deque可以直接比较 == ！=  < >
 stack 适配器所关联的基础容器可以是任意一种顺序容器类型。因此,stack 栈可以建立在vector、list 或者 deque 容器之上。而 queue 适配器要求其关联的基础容器必须提供 push_front 运算,因此只能建立在 list 容器上,而不能建立在vector 容器上。priority_queue 适配器要求提供随机访问功能,因此可建立在vector 或 deque 容器上,但不能建立在 list 容器上。
 
 两个相同类型的适配器可以做相等、不等、小于、大于、小于等于以及等于关系比较,只要基础元素类型支持等于和小于操作符既可
+
+##关联容器
+###map
+对map迭代器进行解引用时,将获得一个引用,指向容器中一个 value_type 类型的值。对于 map 容器,其 value_type 是 pair 类型:**它**
+**的值成员可以修改,但键成员不能修改。** 键是const类型的
+
+map 类额外定义了两种类型:key_type 和 mapped_type,以获得键或值的类型。
+
+map 可以这么插入 word_count.insert(map<string, int>::value_type("Anna", 1));
+
+**map 对象中一个给定键只对应一个元素。如果试图插入的元素所对应的键已在容器中,则 insert 将不做任何操作。**
+
+map.insert 的返回值是一个pair. 指向插入元素的迭代器和一个bool类型
+
+对于 map 对象,count 成员的返回值只能是 0 或 1。map 容器只允许一个键对应一个实例,所以 count 可有效地表明一个键是否存在。而对于 multimaps容器,count 的返回值将有更多的用途
+
+**map 容器的 erase 操作返回 void,而顺序容器的 erase 操作则返回一个迭代器,指向被删除元素后面的元素。**当map删除参数用key_type时，返回删除元素个数，当删除元素是迭代器时，返回void
+
+与 map 容器的操作一样,带有一个键参数的 insert 版本返回 pair 类型对象,包含一个迭代器和一个 bool 值,迭代器指向拥有该键的元素,
+而 bool 值表明是否添加了元素。使用迭代器对的 insert 版本返回 void 类型。
+
+set 中的键也为 const。在获得指向 set 中某元素的迭代器后,只能对其做读操作,而不能做写操作.
+
+multimap和 multiset 类型与相应的单元素版本具有相同的头文件定义:分别是 map 和set 头文件。
+
+multimap 和 multiset 所支持的操作分别与 map 和 set 的操作相同,只有一个例外:**multimap 不支持下标运算**。
+
+由于键不要求是唯一的,因此每次调用 insert 总会添加一个元素。**也可有相同键值的pair**？
+
+lower_bound 和 upper_bound，equal_range  非常好的三个函数。
+
+**lower_bound 返回的迭代器不一定指向拥有特定键的元素。**如果该键不在容器中,则 lower_bound 返回在保持容器元素顺序的前提下该键应被插入的第一个位置。
+
+
+###泛型算法
+泛型算法不改变容器大小
+算法库 #include <algorithm>
+算数算法库#include <numeric>
+accumulate
+find_first_of
+fill fill_n
+back_inserter
+算法_copy版本  不改变原容器
+unique
+sort stable_sort 
+count_if
+
+unique 实际上并没有删除任何元素,而是将无重复的元素复制到序列的前端,从而覆盖相邻的重复元素。unique 返回的迭代器指向超出无重复的元素范围末端的下一位置。**（泛型算法不改变容器大小）**
+
+fill_n (back_inserter(vec), 10, 0); // appends 10 elements to vec
+现在,fill_n 函数每写入一个值,都会通过 back_inserter 生成的插入迭代器实现。效果相当于在 vec 上调用 push_back,在 vec 末尾添加 10 个元素,每个元素的值都是 0
+
+算法不直接修改容器的大小。如果需要添加或删除元素,则必须使用容器操作。
+
+**迭代器**
+* 插入迭代器
+* iostream迭代器
+* 反向迭代器
+
+back_inserter,创建使用 push_back 实现插入的迭代器。
+front_inserter,使用 push_front 实现插入。
+inserter,使用 insert 实现插入操作。除了所关联的容器外,inserter还带有第二实参:指向插入起始位置的迭代器。
+
+流迭代器只定义了最基本的迭代器操作:自增、解引用和赋值。此外,可比较两个 istream 迭代器是否相等(或不等)。而 ostream 迭代器则不提供比较运算(表 11.2)。
+
+ostream_iterator 对象必须与特定的流绑定在一起。在创建istream_iterator 时,可直接将它绑定到一个流上。另一种方法是在创建时不
+提供实参,则该迭代器指向超出末端位置。**ostream_iterator 不提供超出末端迭代器**。
+
+更有趣的是可以这样重写程序:
+istream_iterator<int> in_iter(cin); // read ints from cin
+
+istream_iterator<int> eof;
+
+// istream "end" iterator
+
+vector<int> vec(in_iter, eof); // construct vec from an iterator range
+
+**好方便啊**
+
+流迭代器有下面几个重要的限制:
+1. 不可能从 ostream_iterator 对象读入,也不可能写到istream_iterator 对象中。
+1. 一旦给 ostream_iterator 对象赋了一个值,写入就提交了。赋值后,没有办法再改变这个值。此外,ostream_iterator 对象中每个不同的值都只能正好输出一次。
+1. ostream_iterator 没有 -> 操作符。
+
+对于 list 对象,应该优先使用 list 容器特有的成员版本,而不是泛型算法。
+
+##类
+与类有关的三个新特征:友元(friend)、可变成员(mutable)、和静态成员(static)。
+
+在类内部,声明成员函数是必需的,而定义成员函数则是可选的。**在类内部定义的函数默认为 inline** 记住！
+
+将关键字 const 加在形参表之后,就可以将成员函数声明为常量:
+double avg_price() const;
+const 成员不能改变其所操作的对象的数据成员。const 必须同时出现在声明和定义中,若只出现在其中一处,就会出现一个编译时错误。
+
+在类的左花括号之后、第一个访问标号之前定义成员的访问级别,其值依赖于类是如何定义的。**如果类是用struct 关键字定义的,则在第一个访问标号之前的成员是公有的;如果类是用class 关键字是定义的,则这些成员是私有的。**
