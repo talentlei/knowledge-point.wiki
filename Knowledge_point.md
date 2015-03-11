@@ -39,6 +39,8 @@ C++ set遍历时是有序的吗？set的实现？ find 和count的用法区别
 
 multimap的实现？
 
+有 class 关键字定义的类和用 struct 定义的类有什么不同?
+
 ## Java
 
 
