@@ -1,0 +1,17 @@
+baidu 百度互联网数据研发部 内推暑期实习
+http://www.newsmth.net/nForum/#!article/Intern/168933
+
+招行信用卡中心 截至3.31  暑期实习
+http://www.newsmth.net/nForum/#!article/Intern/168920
+
+百度商务搜索部  非应届生或保研  实习
+http://www.newsmth.net/nForum/#!article/Intern/168913
+
+摩根士丹利信息技术部2015年暑期实习宣讲会及网申  4.12网申截至 暑期实习
+http://www.newsmth.net/nForum/#!article/Intern/168834
+
+腾讯暑期实习推荐
+http://bbs.byr.cn/#!article/ParttimeJob/414517
+
+搜狐 内推  截至时间3.18
+http://tristan-xi.org/?p=391
