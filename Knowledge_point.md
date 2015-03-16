@@ -15,14 +15,14 @@ map 和 multimap的区别？
 
 map的实现方法有哪些?
 
-string 的内存怎么实现？长度的动态变化怎么处理？
+常用的垃圾回收方法？
+http://blog.csdn.net/chenlei0630/article/details/44308299
 
+string 的内存怎么实现？长度的动态变化怎么处理？
 隐式公享写时拷贝 http://blog.csdn.net/ljianhui/article/details/22895505
 
 虚函数和继承的关系？虚函数怎么实现？什么是虚函数，虚函数的作用，为什么要有虚函数以及虚函数的使用等等?
-
 http://blog.csdn.net/chenlei0630/article/details/44302973
-
 http://blog.csdn.net/chenlei0630/article/details/44275901
 
 为什么要有虚函数机制。什么情况会使用多态机制？
@@ -89,7 +89,9 @@ http://blog.csdn.net/v_july_v/article/details/7382693
 ##面试问题
 自我介绍(要突出亮点)
 
-实习和项目经历中的每个细节要非常熟悉
+介绍一下自己的优势，不足(这点要慎重)，以及今后的职业规划(要好好准备)
+
+实习和项目经历中的每个细节要非常熟悉，项目中的难点
 
 工作中遇到的问题(如何解决的？ 要回编故事)
 
