@@ -5,11 +5,19 @@ Welcome to the knowledge-point wiki!
 
 堆和栈的区别?
 
-map的实现方法有哪些?
+inline 和宏的区别？
+
+声明和定义的区别？
 
 map 和hash map的区别？
 
 map 和 multimap的区别？
+
+map的实现方法有哪些?
+
+string 的内存怎么实现？长度的动态变化怎么处理？
+
+隐式公享写时拷贝 http://blog.csdn.net/ljianhui/article/details/22895505
 
 虚函数和继承的关系？虚函数怎么实现？什么是虚函数，虚函数的作用，为什么要有虚函数以及虚函数的使用等等?
 
@@ -21,15 +29,10 @@ http://blog.csdn.net/chenlei0630/article/details/44275901
 
 有“虚函数”所在的类为抽象类，这种类可以实例化对象（定义对象），其中的虚函数可以被子类进行重写（注意不是重载）。如果一个类中存在“纯虚函数”的话这个类就是虚基类，这种类是没法实例化对象（定义对象）的，虚基类一般用于定义接口。
 
-static的作用？
+static的作用？const的作用？
 
-const的作用？
 * 定义常量，定义时必须被初始化
 * 与其他变量不同,除非特别说明,在**全局作用域声明的 const 变量是定义该对象的文件的局部变量**（记住哦）。此变量只存在于那个文件中,不能被其他文件访问。
-
-inline 和宏的区别？
-
-声明和定义的区别？
 
 extern的作用？
 extern 声明不是定义,也不分配存储空间。事实上,它只是说明变量定义在程序的其他地方。程序中变量可以声明多次,但只能定义一次。
@@ -42,6 +45,12 @@ int *const ptr =&a;   //const指针
 
 重载和const形参的关系？
 引用和指针形参可以用来重载，其他类型是重复定义
+
+怎么样减少编译文件依赖?
+http://blog.csdn.net/lostown/article/details/664579
+
+.h和.cpp的区别?
+http://www.cnblogs.com/shelvenn/archive/2008/02/02/1062446.html
 
 C++ set遍历时是有序的吗？set的实现？ find 和count的用法区别
 
