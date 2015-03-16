@@ -18,6 +18,9 @@ map的实现方法有哪些?
 常用的垃圾回收方法？
 http://blog.csdn.net/chenlei0630/article/details/44308299
 
+类成员变量声明顺序不同 sizeof 不同？
+http://m.blog.csdn.net/blog/caiyuanfa/8814476
+
 string 的内存怎么实现？长度的动态变化怎么处理？
 隐式公享写时拷贝 http://blog.csdn.net/ljianhui/article/details/22895505
 
