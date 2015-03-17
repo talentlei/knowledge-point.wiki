@@ -15,6 +15,8 @@ map 和 multimap的区别？
 
 map的实现方法有哪些?
 
+函数名的形参可以只给类型不给形参名吗？  **可以**
+
 常用的垃圾回收方法？
 http://blog.csdn.net/chenlei0630/article/details/44308299
 
@@ -27,6 +29,8 @@ string 的内存怎么实现？长度的动态变化怎么处理？
 虚函数和继承的关系？虚函数怎么实现？什么是虚函数，虚函数的作用，为什么要有虚函数以及虚函数的使用等等?
 http://blog.csdn.net/chenlei0630/article/details/44302973
 http://blog.csdn.net/chenlei0630/article/details/44275901
+
+任意**非 static 成员函数都可以是虚函数(意即static成员函数不能是虚函数)**。保留字只在类内部的成员函数声明中出现,不能用在类定义体外部出现的函数定义上。
 
 为什么要有虚函数机制。什么情况会使用多态机制？
 
