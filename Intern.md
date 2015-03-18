@@ -1,6 +1,9 @@
 baidu 百度互联网数据研发部 内推暑期实习
 http://www.newsmth.net/nForum/#!article/Intern/168933
 
+【百度·最高奖团队】复合搜索部智能推荐团队实习生招聘 
+http://bbs.byr.cn/#!article/ParttimeJob/419218
+
 招行信用卡中心 截至3.31  暑期实习
 http://www.newsmth.net/nForum/#!article/Intern/168920
 
