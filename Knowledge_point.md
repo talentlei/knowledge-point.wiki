@@ -96,7 +96,9 @@ LDA 和pLSA不同的是LDA中假设了很多先验分布，且一般参数的先
 
 ## 海量数据处理问题
 
-http://blog.csdn.net/v_july_v/article/details/7382693
+july 博客 http://blog.csdn.net/v_july_v/article/details/7382693
+
+MapReduce  http://blog.jobbole.com/80619/
 
 ##面试问题
 自我介绍(要突出亮点)
