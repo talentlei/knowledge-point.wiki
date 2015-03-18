@@ -1,5 +1,6 @@
 baidu 百度互联网数据研发部 内推暑期实习
 http://www.newsmth.net/nForum/#!article/Intern/168933
+http://bbs.byr.cn/#!article/ParttimeJob/418068
 
 【百度·最高奖团队】复合搜索部智能推荐团队实习生招聘 
 http://bbs.byr.cn/#!article/ParttimeJob/419218
@@ -19,4 +20,11 @@ http://bbs.byr.cn/#!article/ParttimeJob/414517
 搜狐 内推  截至时间3.18(已投)
 http://tristan-xi.org/?p=391
 
-网易游戏  暑期内推 截止 3.26(已投) http://bbs.byr.cn/#!article/ParttimeJob/414631 
+网易游戏  暑期内推 截止 3.26(已投) 
+http://bbs.byr.cn/#!article/ParttimeJob/414631 
+
+【实习内推】京东数字营销部广告算法实习生
+http://bbs.byr.cn/#!article/ParttimeJob/410090
+
+微软 预科生计划
+http://www.joinms.com/cn_c/index.html?jump=577714
