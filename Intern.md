@@ -10,8 +10,10 @@ http://www.newsmth.net/nForum/#!article/Intern/168913
 摩根士丹利信息技术部2015年暑期实习宣讲会及网申  4.12网申截至 暑期实习
 http://www.newsmth.net/nForum/#!article/Intern/168834
 
-腾讯暑期实习推荐
+腾讯暑期实习推荐(找李利师姐内推微信)
 http://bbs.byr.cn/#!article/ParttimeJob/414517
 
-搜狐 内推  截至时间3.18
+搜狐 内推  截至时间3.18(已投)
 http://tristan-xi.org/?p=391
+
+网易游戏  暑期内推 截止 3.26(已投) http://bbs.byr.cn/#!article/ParttimeJob/414631 
