@@ -28,3 +28,6 @@ http://bbs.byr.cn/#!article/ParttimeJob/410090
 
 微软 预科生计划
 http://www.joinms.com/cn_c/index.html?jump=577714
+
+中国银联“银星计划”2015年实习生招聘公告
+http://bbs.byr.cn/#!article/ParttimeJob/420636
