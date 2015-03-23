@@ -9,6 +9,9 @@ inline 和宏的区别？
 
 声明和定义的区别？
 
+new和malloc的区别
+http://www.cnblogs.com/fly1988happy/archive/2012/04/26/2470542.html
+
 map 和hash map的区别？
 
 map 和 multimap的区别？
