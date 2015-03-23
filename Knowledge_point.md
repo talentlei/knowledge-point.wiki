@@ -12,6 +12,8 @@ inline 和宏的区别？
 new和malloc的区别
 http://www.cnblogs.com/fly1988happy/archive/2012/04/26/2470542.html
 
+static静态声明和未命名的命名空间的区别？
+
 map 和hash map的区别？
 
 map 和 multimap的区别？
