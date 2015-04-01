@@ -107,6 +107,13 @@ july 博客 http://blog.csdn.net/v_july_v/article/details/7382693
 
 MapReduce  http://blog.jobbole.com/80619/
 
+##Algorithm
+二叉树遍历(前中后，递归非递归)
+
+图的BFS，DFS遍历。
+
+二分查找时 mid= (low+high)/2  **最好改为 mid= low+(high-low)/2 防止求和溢出**
+
 ##面试问题
 自我介绍(要突出亮点)
 
