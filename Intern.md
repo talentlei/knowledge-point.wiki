@@ -14,7 +14,7 @@ http://www.newsmth.net/nForum/#!article/Intern/168913
 摩根士丹利信息技术部2015年暑期实习宣讲会及网申  4.12网申截至 暑期实习
 http://www.newsmth.net/nForum/#!article/Intern/168834
 
-腾讯暑期实习推荐(找李利师姐内推微信)
+腾讯暑期实习推荐(找李利师姐内推微信 已投)
 http://bbs.byr.cn/#!article/ParttimeJob/414517
 
 搜狐 内推  截至时间3.18(已投)
@@ -26,8 +26,21 @@ http://bbs.byr.cn/#!article/ParttimeJob/414631
 【实习内推】京东数字营销部广告算法实习生
 http://bbs.byr.cn/#!article/ParttimeJob/410090
 
-微软 预科生计划
+微软 预科生计划(已投)
 http://www.joinms.com/cn_c/index.html?jump=577714
 
 中国银联“银星计划”2015年实习生招聘公告
 http://bbs.byr.cn/#!article/ParttimeJob/420636
+
+360(已投)
+
+360内推
+http://bbs.byr.cn/#!article/ParttimeJob/424753
+
+去哪儿(已投)
+
+百度春招（）
+http://talent.baidu.com/baidu/web/index/CompbaiduPageindex
+
+京东 （已投）
+
