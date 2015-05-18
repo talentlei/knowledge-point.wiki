@@ -7,3 +7,7 @@ http://www.ahathinking.com/interview
 http://blog.csdn.net/mytestmy/article/details/26961315
 
 
+Design 
+http://blog.csdn.net/sigh1988/article/details/9790337
+
+http://www.hiredintech.com/system-design/the-system-design-process
