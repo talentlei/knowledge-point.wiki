@@ -11,3 +11,5 @@ Design
 http://blog.csdn.net/sigh1988/article/details/9790337
 
 http://www.hiredintech.com/system-design/the-system-design-process
+
+https://onedrive.live.com/view.aspx?resid=3D2C13C4B9776047!2340&ithint=onenote%2c&app=OneNote&authkey=!AOF1uxaBfyjKvew
