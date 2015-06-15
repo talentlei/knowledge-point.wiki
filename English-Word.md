@@ -264,12 +264,12 @@
     曲线统计图 curve diagram
     扇形统计图 pie diagram 
 
-开方 evolution,extraction
-二次方根,平方根 square root
-三次方根,立方根 cube root
-四次方根 the root of four,the fourth root
-n次方根 the root of n,the nth root
+    开方 evolution,extraction
+    二次方根,平方根 square root
+    三次方根,立方根 cube root
+    四次方根 the root of four,the fourth root
+    n次方根 the root of n,the nth root
 
-n^4 The fourth power of n.
-n^2 the square of n.
-n^3 the cube of n.
+    n^4 The fourth power of n.
+    n^2 the square of n.
+    n^3 the cube of n.
