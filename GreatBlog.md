@@ -15,4 +15,10 @@ http://www.hiredintech.com/system-design/the-system-design-process
 
 林基远 资料太棒了！https://onedrive.live.com/view.aspx?resid=3D2C13C4B9776047!2340&ithint=onenote%2c&app=OneNote&authkey=!AOF1uxaBfyjKvew
 
+http://www.hiredintech.com/app/
+
+http://www.codechef.com/wiki/tutorial-expectation
+
+http://www.quora.com/How-should-I-prepare-system-design-questions-for-Google-Facebook-Interview
+
 google 大神！ http://codesays.com/
