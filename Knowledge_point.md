@@ -84,6 +84,10 @@ multimap的实现？
 
 ## Python
 
+## 设计模式
+Singleton 
+
+factory
 ## Machine Learning
 
 你最熟悉的机器学习算法
