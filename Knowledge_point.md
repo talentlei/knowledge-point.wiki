@@ -5,6 +5,8 @@ Welcome to the knowledge-point wiki!
 
  #include<>和#include""的区别
 
+C++结构体和类的数据对齐？
+
 堆和栈的区别?
 
 inline 和宏的区别？
