@@ -22,3 +22,5 @@ http://www.codechef.com/wiki/tutorial-expectation
 http://www.quora.com/How-should-I-prepare-system-design-questions-for-Google-Facebook-Interview
 
 google 大神！ http://codesays.com/
+
+https://github.com/ghostrong/leetcode/blob/master/interview_summary.md
