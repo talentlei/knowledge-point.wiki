@@ -24,3 +24,5 @@ http://www.quora.com/How-should-I-prepare-system-design-questions-for-Google-Fac
 google 大神！ http://codesays.com/
 
 https://github.com/ghostrong/leetcode/blob/master/interview_summary.md
+
+http://www.cnblogs.com/figure9/archive/2013/01/09/2853649.html
