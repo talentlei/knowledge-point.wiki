@@ -7,6 +7,10 @@ Welcome to the knowledge-point wiki!
 
 C++结构体和类的数据对齐？
 
+volatile 变量的作用？
+指示编译器不对变量做任何优化，每次都从内存读取。
+volatile变量在多线程程序很有用，对于全局变量，任意线程都可能修改这些共享对象的变量。用volatile指示编译器不要做优化。
+
 堆和栈的区别?
 
 inline 和宏的区别？
