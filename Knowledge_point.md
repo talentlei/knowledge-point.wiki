@@ -86,7 +86,29 @@ multimap的实现？
 有 class 关键字定义的类和用 struct 定义的类有什么不同?
 
 ## Java
+1. 在try-catch-finally语句块中插入return ， finally语句块是否能够执行？
+可以。
+但是在以下1情况将无法执行：
+1. 虚拟机在try/catch语句块退出
+2. 执行try/catch语句块的线程别杀死。
 
+2. final,finally,finalize的区别
+
+final
+a. 修饰变量，变量不可更改；
+b. 修饰引用，引用变量不能指向堆上的任何其他对象
+c. 修饰方法，方法不能被重写
+d. 修饰类，类不能被继承
+
+finall
+try/catch/finally  finally一定被执行，可以编写资源回收代码
+
+finalize
+当垃圾回收器确定无任何对象指向某个对象实例时，会在销毁对象前调用finalize方法。
+
+
+3. C++模板和java泛型有何不同。
+java泛型必须要求时对象。
 
 ## Python
 
