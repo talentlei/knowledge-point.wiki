@@ -141,6 +141,17 @@ LDA 和pLSA不同的是LDA中假设了很多先验分布，且一般参数的先
 tcp和udp的区别
 http://feinibuke.blog.51cto.com/1724260/340272
 
+## 操作系统
+进程和线程的区别？
+
+请描述一下进程切换时操作系统的行为？
+保存原进程状态信息，初始化被执行进程的状态信息。  区分内核态和用户态，切换只发生在内核态。
+被切换的进程的信息保存在任务状态段(TSS)中。
+http://blog.csdn.net/nkguohao/article/details/9187381
+
+什么是中断？进程空间？用户态？内核态？
+
+
 ## 海量数据处理问题
 
 july 博客 http://blog.csdn.net/v_july_v/article/details/7382693
